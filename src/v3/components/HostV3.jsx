@@ -1,11 +1,11 @@
 import { IconUser } from "../../components/icons.jsx";
 import RevealV3 from "./RevealV3.jsx";
+import hostPhoto from "../../assets/host/host-photo.jpg";
 import "./HostV3.css";
 
-// Swap HOST_PHOTO with an imported image (e.g. from src/assets/) once a
-// real photo is ready — the frame falls back to the silhouette placeholder
-// automatically whenever it's left null, same pattern as MentorsV3.
-const HOST_PHOTO = null;
+// Frame falls back to the silhouette placeholder automatically whenever
+// HOST_PHOTO is left null, same pattern as MentorsV3.
+const HOST_PHOTO = hostPhoto;
 const HOST_NAME = "Excellence Oyeniran";
 const HOST_ROLE = "Host & Convener";
 const HOST_BIO =
