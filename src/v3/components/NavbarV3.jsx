@@ -3,6 +3,7 @@ import { AnimatePresence, motion } from 'framer-motion'
 import MagneticButton from '../../components/MagneticButton.jsx'
 import {
   IconArrowUpRight,
+  IconClose,
   IconMoon,
   IconSun,
   IconVolumeOff,
@@ -27,7 +28,7 @@ const linkVariants = {
   show: { opacity: 1, y: 0, transition: { duration: 0.6, ease: [0.16, 1, 0.3, 1] } },
 }
 
-export default function NavbarV3({ theme = 'dark', onToggleTheme, thunderEnabled = false, onToggleThunder }) {
+export default function NavbarV3({ theme = 'light', onToggleTheme, thunderEnabled = false, onToggleThunder }) {
   const [open, setOpen] = useState(false)
 
   useEffect(() => {
@@ -102,6 +103,18 @@ export default function NavbarV3({ theme = 'dark', onToggleTheme, thunderEnabled
             exit={{ opacity: 0 }}
             transition={{ duration: 0.5, ease: [0.32, 0.72, 0, 1] }}
           >
+            <motion.button
+              type="button"
+              className="v3-navbar-close"
+              aria-label="Close menu"
+              onClick={() => setOpen(false)}
+              initial={{ opacity: 0 }}
+              animate={{ opacity: 1 }}
+              transition={{ delay: 0.15, duration: 0.4 }}
+            >
+              <IconClose />
+            </motion.button>
+
             <motion.nav
               className="v3-navbar-overlay-links"
               aria-label="Mobile"

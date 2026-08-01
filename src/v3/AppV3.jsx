@@ -9,6 +9,7 @@ import LegendV3 from './components/LegendV3.jsx'
 import StepsV3 from './components/StepsV3.jsx'
 import TrailV3 from './components/TrailV3.jsx'
 import EventV3 from './components/EventV3.jsx'
+import HostV3 from './components/HostV3.jsx'
 import MentorsV3 from './components/MentorsV3.jsx'
 import RSVPV3 from './components/RSVPV3.jsx'
 import FooterV3 from './components/FooterV3.jsx'
@@ -16,9 +17,9 @@ import FooterV3 from './components/FooterV3.jsx'
 const THEME_STORAGE_KEY = 'v3-theme'
 
 function getInitialTheme() {
-  if (typeof window === 'undefined') return 'dark'
+  if (typeof window === 'undefined') return 'light'
   const saved = window.localStorage.getItem(THEME_STORAGE_KEY)
-  return saved === 'light' ? 'light' : 'dark'
+  return saved === 'dark' ? 'dark' : 'light'
 }
 
 export default function AppV3() {
@@ -71,6 +72,7 @@ export default function AppV3() {
         <StepsV3 />
         <TrailV3 />
         <EventV3 />
+        <HostV3 />
         <MentorsV3 />
         <RSVPV3 />
       </main>

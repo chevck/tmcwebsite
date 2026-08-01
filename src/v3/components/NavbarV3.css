@@ -156,6 +156,32 @@
   justify-content: center;
 }
 
+.v3-navbar-close {
+  position: absolute;
+  top: 22px;
+  right: max(20px, env(safe-area-inset-right));
+  width: 44px;
+  height: 44px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  border: 1px solid var(--v3-hairline);
+  background: var(--v3-glass-strong);
+  color: var(--v3-ink);
+  cursor: pointer;
+  transition: background-color 0.4s var(--v3-ease-soft), transform 0.5s var(--v3-ease);
+}
+
+.v3-navbar-close:hover {
+  transform: rotate(90deg);
+}
+
+.v3-navbar-close svg {
+  width: 18px;
+  height: 18px;
+}
+
 .v3-navbar-overlay-links {
   display: flex;
   flex-direction: column;

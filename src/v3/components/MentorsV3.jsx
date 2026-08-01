@@ -20,13 +20,6 @@ const MENTORS = [
     photo: null,
   },
   {
-    name: "Olatunde Fafolahan",
-    topic: "Faith",
-    tone: "amber",
-    tilt: 2,
-    photo: null,
-  },
-  {
     name: "David Ohi",
     topic: "Identity / Purpose",
     tone: "emerald",
