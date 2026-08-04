@@ -34,7 +34,7 @@ const MENTORS = [
     photo: null,
   },
   {
-    name: "Emmanuel Omiwale",
+    name: "Emmanuel Omiwole",
     topic: "Grit / Drive / Passion",
     tone: "emerald",
     tilt: -2,
