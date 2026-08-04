@@ -42,12 +42,12 @@ export default function LegendV3() {
 
         <RevealV3 as='p' className='v3-legend-close' delay={280}>
           <strong>THE MOISTURE CONFERENCE exists to interrupt that.</strong> On
-          the <b>28th August, 2026</b>, we gather men aged <b>16 to 24:</b>{" "}
-          brothers, mentors, men who&rsquo;ve stood exactly where we&rsquo;re
-          standing, for a day of honest, unfiltered conversation about the
-          ground beneath our feet. We're not coming to perform, or to pretend,
-          but to get the moisture we&rsquo;ve been lacking, so what&rsquo;s
-          planted in us can actually grow.
+          the <b>28th August, 2026</b>, we gather young men aged <b>16 to 24</b>
+          , and mentors - older men who&rsquo;ve stood exactly where we&rsquo;re
+          standing, for a day of honest conversation about the ground beneath
+          our feet. We're not coming to perform, or to pretend, but to get the
+          moisture we&rsquo;ve been lacking, so what&rsquo;s planted in us can
+          actually grow.
         </RevealV3>
       </div>
     </section>

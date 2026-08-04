@@ -25,7 +25,7 @@ export default function EventDetails() {
             </div>
             <div>
               <p className="event-card-label">Time</p>
-              <p className="event-card-value">12:00 PM</p>
+              <p className="event-card-value">11:00 AM</p>
             </div>
           </div>
 

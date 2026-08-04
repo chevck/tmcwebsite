@@ -1,8 +1,7 @@
 import { useEffect, useState } from 'react'
 import { Link } from 'react-router-dom'
-import { IconArrowUpRight, IconMenu, IconClose } from '../../components/icons.jsx'
+import { IconArrowUpRight, IconMenu, IconClose, LogoMark } from '../../components/icons.jsx'
 import MagneticButton from '../../components/MagneticButton.jsx'
-import Mascot from './Mascot.jsx'
 import './NavbarV2.css'
 
 const LINKS = [
@@ -26,7 +25,7 @@ export default function NavbarV2() {
     <header className="v2-navbar">
       <div className="v2-container v2-navbar-inner">
         <a className="v2-navbar-brand" href="#top" onClick={() => setOpen(false)}>
-          <Mascot variant="drip" size={34} bob={false} />
+          <LogoMark className="v2-navbar-brand-icon" />
           <span>
             The Moisture
             <br />

@@ -107,7 +107,7 @@ export default function FormV4() {
               <CheckCircle weight="light" size={40} />
               <h3>You are in, {values.fullName.trim().split(' ')[0]}.</h3>
               <p>
-                We will see you Friday, August 28th at 12:00 PM, University of
+                We will see you Friday, August 28th at 11:00 AM, University of
                 Ibadan. Keep an eye on your email for updates before the day.
               </p>
               <button type="button" className="v4-btn v4-btn-ghost" onClick={reset}>

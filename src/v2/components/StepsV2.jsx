@@ -27,7 +27,7 @@ export default function StepsV2() {
               <IconCalendar />
             </div>
             <h3>Show Up Thirsty</h3>
-            <p>Friday, August 28th, 12PM, University of Ibadan. Come as you are.</p>
+            <p>Friday, August 28th, 11AM, University of Ibadan. Come as you are.</p>
           </RevealV2>
         </div>
       </div>

@@ -11,6 +11,19 @@
   align-items: start;
 }
 
+.v4-footer-brand {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  align-items: flex-start;
+}
+
+.v4-footer-brand-icon {
+  width: auto;
+  height: 16px;
+  color: var(--v4-ink);
+}
+
 .v4-footer-title {
   font-family: var(--v4-font-display);
   font-weight: 600;

@@ -26,7 +26,7 @@ export default function EventStripV2() {
                 </li>
                 <li>
                   <IconClock />
-                  <span>12:00 PM</span>
+                  <span>11:00 AM</span>
                 </li>
                 <li>
                   <IconPin />

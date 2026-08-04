@@ -1,5 +1,9 @@
 import { motion } from "framer-motion";
-import { IconArrowUpRight, IconCalendar, IconCheck } from "../../components/icons.jsx";
+import {
+  IconArrowUpRight,
+  IconCalendar,
+  IconCheck,
+} from "../../components/icons.jsx";
 import MagneticButton from "../../components/MagneticButton.jsx";
 import RevealV3 from "./RevealV3.jsx";
 import "./StepsV3.css";
@@ -28,12 +32,12 @@ export default function StepsV3() {
                 the room.
               </p>
               <MagneticButton
-                as="a"
-                href="#rsvp"
-                className="v3-btn v3-btn-ghost v3-step-card-cta"
+                as='a'
+                href='#rsvp'
+                className='v3-btn v3-btn-ghost v3-step-card-cta'
               >
                 Go to the form
-                <span className="v3-btn-icon">
+                <span className='v3-btn-icon'>
                   <IconArrowUpRight />
                 </span>
               </MagneticButton>
@@ -71,7 +75,7 @@ export default function StepsV3() {
               </div>
               <h3>Show up thirsty</h3>
               <p>
-                Friday, August 28th, 12PM, University of Ibadan.
+                Friday, August 28th, 11AM, University of Ibadan.
                 <br />
                 Come as you are.
               </p>

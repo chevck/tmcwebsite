@@ -37,8 +37,8 @@
 }
 
 .navbar-brand-icon {
-  width: 26px;
-  height: 26px;
+  width: auto;
+  height: 18px;
   color: var(--soil);
   flex-shrink: 0;
 }

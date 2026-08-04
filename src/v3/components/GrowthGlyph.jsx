@@ -20,11 +20,11 @@ const VINE_PATH =
 const stemProgress = (cy) => (470 - cy) / (470 - 20)
 
 const LEAVES = [
-  { cx: 141, cy: 388, r: 10, rot: -18 },
-  { cx: 205, cy: 322, r: 12, rot: 22 },
-  { cx: 128, cy: 258, r: 9, rot: -24 },
-  { cx: 198, cy: 190, r: 11, rot: 20 },
-  { cx: 142, cy: 118, r: 9, rot: -16 },
+  { cx: 141, cy: 388, r: 14, rot: -18 },
+  { cx: 205, cy: 322, r: 17, rot: 22 },
+  { cx: 128, cy: 258, r: 13, rot: -24 },
+  { cx: 198, cy: 190, r: 15, rot: 20 },
+  { cx: 142, cy: 118, r: 13, rot: -16 },
 ].map((leaf) => ({ ...leaf, delay: GROW_START + stemProgress(leaf.cy) * GROW_DURATION }))
 
 const GROW_END = GROW_START + GROW_DURATION
@@ -110,7 +110,7 @@ export default function GrowthGlyph({ className = '' }) {
             ry={leaf.r * 0.62}
             fill="none"
             stroke="#55d9a3"
-            strokeWidth="1.6"
+            strokeWidth="1.9"
             transform={`rotate(${leaf.rot} ${leaf.cx} ${leaf.cy})`}
           />
         </motion.g>
@@ -133,6 +133,7 @@ export default function GrowthGlyph({ className = '' }) {
           },
         }}
       />
+
       <motion.circle
         cx="178"
         cy="20"

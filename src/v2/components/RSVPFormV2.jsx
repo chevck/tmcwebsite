@@ -115,7 +115,7 @@ export default function RSVPFormV2() {
               </div>
               <h3>You&rsquo;re in, {values.fullName.trim().split(" ")[0]}.</h3>
               <p>
-                We&rsquo;ll see you Friday, August 28th at 12:00 PM, University
+                We&rsquo;ll see you Friday, August 28th at 11:00 AM, University
                 of Ibadan. Keep an eye on your email for updates before the day.
               </p>
               <MagneticButton

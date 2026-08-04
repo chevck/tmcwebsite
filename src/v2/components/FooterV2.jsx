@@ -1,6 +1,5 @@
 import { Link } from 'react-router-dom'
-import { IconInstagram, IconWhatsapp, IconX } from '../../components/icons.jsx'
-import Mascot from './Mascot.jsx'
+import { IconInstagram, IconWhatsapp, IconX, LogoMark } from '../../components/icons.jsx'
 import RevealV2 from './RevealV2.jsx'
 import './FooterV2.css'
 
@@ -17,7 +16,7 @@ export default function FooterV2() {
     <footer className="v2-footer">
       <RevealV2 as="div" className="v2-container v2-footer-inner">
         <div className="v2-footer-brand">
-          <Mascot variant="drip" size={40} bob={false} />
+          <LogoMark className="v2-footer-brand-icon" />
           <span>
             The Moisture
             <br />

@@ -24,8 +24,8 @@
 }
 
 .footer-brand-icon {
-  width: 28px;
-  height: 28px;
+  width: auto;
+  height: 20px;
   color: var(--gold);
 }
 

@@ -21,6 +21,11 @@
   text-transform: uppercase;
 }
 
+.v2-footer-brand-icon {
+  width: auto;
+  height: 20px;
+}
+
 .v2-footer-brand p {
   font-family: var(--v2-font-body);
   font-weight: 500;

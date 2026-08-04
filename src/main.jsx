@@ -6,6 +6,7 @@ import App from './App.jsx'
 import AppV2 from './v2/AppV2.jsx'
 import AppV3 from './v3/AppV3.jsx'
 import AppV4 from './v4/AppV4.jsx'
+import ContactWidget from './components/ContactWidget.jsx'
 
 createRoot(document.getElementById('root')).render(
   <StrictMode>
@@ -17,6 +18,7 @@ createRoot(document.getElementById('root')).render(
         <Route path="/v3" element={<App />} />
         <Route path="/v4" element={<AppV4 />} />
       </Routes>
+      <ContactWidget />
     </BrowserRouter>
   </StrictMode>,
 )

@@ -30,6 +30,12 @@
   margin-right: auto;
 }
 
+.v2-navbar-brand-icon {
+  width: auto;
+  height: 17px;
+  flex-shrink: 0;
+}
+
 .v2-navbar-links {
   display: flex;
   align-items: center;

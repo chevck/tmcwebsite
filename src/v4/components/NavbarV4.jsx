@@ -2,6 +2,7 @@ import { useEffect, useState } from 'react'
 import { Link } from 'react-router-dom'
 import { List, X, ArrowUpRight } from '@phosphor-icons/react'
 import MagneticButton from '../../components/MagneticButton.jsx'
+import { LogoMark } from '../../components/icons.jsx'
 import './NavbarV4.css'
 
 const LINKS = [
@@ -24,6 +25,7 @@ export default function NavbarV4() {
     <header className="v4-navbar">
       <div className="v4-container v4-navbar-inner">
         <a href="#top" className="v4-navbar-brand" onClick={() => setOpen(false)}>
+          <LogoMark className="v4-navbar-brand-icon" />
           The Moisture Conference
         </a>
 

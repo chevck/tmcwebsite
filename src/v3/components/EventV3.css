@@ -7,7 +7,7 @@
 .v3-event-art {
   position: relative;
   min-height: 280px;
-  background: linear-gradient(180deg, #0d1b17, #070c0b);
+  background: linear-gradient(180deg, #fdf1dc 0%, #f6cf98 55%, #eba968 100%);
 }
 
 .v3-event-art-svg {

@@ -39,9 +39,9 @@ export default function HeroV3() {
 
           <motion.p className='v3-hero-sub' custom={0.22} variants={fadeUp}>
             THE MOISTURE CONFERENCE brings men ages 16-24 into honest,
-            unfiltered conversation about the dry ground we all stand on:
-            family, feelings, desires, career, community, faith, before it costs
-            us the life we were meant to grow into.
+            unfiltered conversation about the dry ground we all find ourselves
+            on: family, feelings, desires, career, community, faith, before it
+            costs us the life we were meant to grow into.
           </motion.p>
 
           <motion.div
@@ -78,7 +78,7 @@ export default function HeroV3() {
             </div>
             <div className='v3-hero-info-item'>
               <IconClock />
-              <span>12:00 PM</span>
+              <span>11:00 AM</span>
             </div>
             <div className='v3-hero-info-item'>
               <IconPin />

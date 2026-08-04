@@ -56,7 +56,7 @@ export default function Hero() {
           <div className='hero-info-divider' />
           <div className='hero-info-item'>
             <IconClock />
-            <span>12:00 PM</span>
+            <span>11:00 AM</span>
           </div>
           <div className='hero-info-divider' />
           <div className='hero-info-item'>

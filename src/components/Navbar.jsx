@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'react'
-import { IconDrop, IconMenu, IconClose } from './icons.jsx'
+import { LogoMark, IconMenu, IconClose } from './icons.jsx'
 import './Navbar.css'
 
 const LINKS = [
@@ -31,7 +31,7 @@ export default function Navbar() {
     <header className={`navbar ${scrolled ? 'navbar-scrolled' : ''}`}>
       <div className="container navbar-inner">
         <a className="navbar-brand" href="#top" onClick={() => setOpen(false)}>
-          <IconDrop className="navbar-brand-icon" />
+          <LogoMark className="navbar-brand-icon" />
           <span>
             The Moisture
             <br />

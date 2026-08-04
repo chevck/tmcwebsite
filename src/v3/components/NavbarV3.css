@@ -38,11 +38,8 @@
 }
 
 .v3-navbar-mark {
-  width: 9px;
-  height: 9px;
-  border-radius: 50%;
-  background: var(--v3-amber);
-  box-shadow: 0 0 0 4px var(--v3-amber-soft);
+  width: auto;
+  height: 15px;
   flex-shrink: 0;
 }
 

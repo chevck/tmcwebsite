@@ -58,7 +58,7 @@ export default function HeroV2() {
           </div>
           <div className="v2-hero-info-item">
             <IconClock />
-            <span>12:00 PM</span>
+            <span>11:00 AM</span>
           </div>
           <div className="v2-hero-info-item">
             <IconPin />

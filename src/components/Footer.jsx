@@ -1,5 +1,5 @@
 import { Link } from 'react-router-dom'
-import { IconDrop, IconInstagram, IconWhatsapp, IconX } from './icons.jsx'
+import { LogoMark, IconInstagram, IconWhatsapp, IconX } from './icons.jsx'
 import Reveal from './Reveal.jsx'
 import SectionDivider from './SectionDivider.jsx'
 import './Footer.css'
@@ -19,7 +19,7 @@ export default function Footer() {
 
       <Reveal as="div" className="container footer-inner">
         <div className="footer-brand">
-          <IconDrop className="footer-brand-icon" />
+          <LogoMark className="footer-brand-icon" />
           <span>
             The Moisture
             <br />

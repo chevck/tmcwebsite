@@ -1,5 +1,6 @@
 import { Link } from 'react-router-dom'
 import { InstagramLogo, WhatsappLogo, XLogo } from '@phosphor-icons/react'
+import { LogoMark } from '../../components/icons.jsx'
 import RevealV4 from './RevealV4.jsx'
 import './FooterV4.css'
 
@@ -15,6 +16,7 @@ export default function FooterV4() {
     <footer className="v4-footer">
       <RevealV4 as="div" className="v4-container v4-footer-inner">
         <div className="v4-footer-brand">
+          <LogoMark className="v4-footer-brand-icon" />
           <p className="v4-footer-title">The Moisture Conference</p>
           <p className="v4-footer-desc">
             A conference for young men, ages 16 to 24.
