@@ -4,6 +4,11 @@ import "./MentorsV3.css";
 // Drop a mentor's photo in src/assets/mentors/, import it here, and set it
 // as that mentor's `photo` below — cards fall back to the glowing initials
 // ring automatically when `photo` is left unset.
+//
+// Unveiling: mentors are revealed one at a time in the run-up to the event.
+// `revealed: false` keeps the card in place (same stack, same layout) but
+// blurs the photo/name/topic and shows a "Revealing Soon" veil instead —
+// flip it to `true` per mentor as each one is ready to be announced.
 const MENTORS = [
   {
     name: "Olatunde Fafolahan",
@@ -11,6 +16,7 @@ const MENTORS = [
     tone: "amber",
     tilt: -2.5,
     photo: null,
+    revealed: false,
   },
   {
     name: "Ifeoluwa Ogunsanya",
@@ -18,6 +24,7 @@ const MENTORS = [
     tone: "emerald",
     tilt: 2,
     photo: null,
+    revealed: false,
   },
   {
     name: "David Ohi",
@@ -25,6 +32,7 @@ const MENTORS = [
     tone: "emerald",
     tilt: -1.5,
     photo: null,
+    revealed: false,
   },
   {
     name: "Enioluwa Odunjo",
@@ -32,6 +40,7 @@ const MENTORS = [
     tone: "amber",
     tilt: 2.5,
     photo: null,
+    revealed: false,
   },
   {
     name: "Emmanuel Omiwole",
@@ -39,6 +48,7 @@ const MENTORS = [
     tone: "emerald",
     tilt: -2,
     photo: null,
+    revealed: false,
   },
   {
     name: "Excellence Oyeniran",
@@ -46,6 +56,7 @@ const MENTORS = [
     tone: "amber",
     tilt: 1.5,
     photo: null,
+    revealed: true,
   },
 ];
 
@@ -79,27 +90,39 @@ export default function MentorsV3() {
           {MENTORS.map((mentor, index) => (
             <RevealV3
               as='div'
-              className='v3-bezel v3-mentor-card'
+              className={`v3-bezel v3-mentor-card ${mentor.revealed ? '' : 'v3-mentor-card-veiled'}`}
               key={mentor.name}
               delay={(index % 3) * 90}
               style={{ rotate: mentor.tilt }}
               whileHover={{ rotate: 0, y: -6 }}
             >
               <div className='v3-bezel-core v3-mentor-card-core'>
-                <div className={`v3-mentor-ring v3-mentor-ring-${mentor.tone}`}>
-                  {mentor.photo ? (
-                    <img
-                      src={mentor.photo}
-                      alt={mentor.name}
-                      className='v3-mentor-photo'
-                    />
-                  ) : (
-                    <span>{initials(mentor.name)}</span>
-                  )}
+                <div
+                  className='v3-mentor-card-identity'
+                  aria-hidden={mentor.revealed ? undefined : true}
+                >
+                  <div className={`v3-mentor-ring v3-mentor-ring-${mentor.tone}`}>
+                    {mentor.photo ? (
+                      <img
+                        src={mentor.photo}
+                        alt={mentor.name}
+                        className='v3-mentor-photo'
+                      />
+                    ) : (
+                      <span>{initials(mentor.name)}</span>
+                    )}
+                  </div>
+                  <p className='v3-mentor-eyebrow'>Mentor</p>
+                  <h3>{mentor.name}</h3>
+                  <span className='v3-mentor-topic'>{mentor.topic}</span>
                 </div>
-                <p className='v3-mentor-eyebrow'>Mentor</p>
-                <h3>{mentor.name}</h3>
-                <span className='v3-mentor-topic'>{mentor.topic}</span>
+
+                {!mentor.revealed && (
+                  <div className='v3-mentor-veil'>
+                    <span className='v3-mentor-veil-badge'>Revealing Soon</span>
+                    <span className='v3-sr-only'>A mentor still to be announced.</span>
+                  </div>
+                )}
               </div>
             </RevealV3>
           ))}

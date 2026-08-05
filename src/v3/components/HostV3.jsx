@@ -7,7 +7,7 @@ import "./HostV3.css";
 // HOST_PHOTO is left null, same pattern as MentorsV3.
 const HOST_PHOTO = hostPhoto;
 const HOST_NAME = "Excellence Oyeniran";
-const HOST_ROLE = "Host & Convener";
+const HOST_ROLE = "Convener";
 const HOST_BIO =
   "What I care about most is contributing to helping people become the best version of themselves. When a man rises into who he's meant to be, everything around him holds. That's why I'm hosting this — to help men stand, and stand as godly men.";
 
@@ -32,7 +32,7 @@ export default function HostV3() {
             <div className='v3-host-copy'>
               <p className='v3-eyebrow'>
                 <span className='v3-eyebrow-dot' />
-                Meet Your Host
+                Meet The Convener
               </p>
               <h2>{HOST_NAME}</h2>
               <span className='v3-host-role'>{HOST_ROLE}</span>

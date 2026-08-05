@@ -118,6 +118,18 @@
   padding: 0 24px;
 }
 
+.v3-sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
 .v3-section {
   padding: clamp(72px, 11vw, 152px) 0;
   position: relative;

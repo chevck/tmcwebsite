@@ -1,7 +1,6 @@
 import {
   IconInstagram,
-  IconWhatsapp,
-  IconX,
+  IconMail,
   LogoMark,
 } from "../../components/icons.jsx";
 import RevealV3 from "./RevealV3.jsx";
@@ -43,16 +42,17 @@ export default function FooterV3() {
           ))}
         </nav>
 
-        {/* Social handles not yet provided — wire up real links here */}
         <div className='v3-footer-social'>
-          <a href='#' aria-label='Instagram'>
+          <a
+            href='https://www.instagram.com/themoistureconference/'
+            target='_blank'
+            rel='noopener noreferrer'
+            aria-label='Instagram'
+          >
             <IconInstagram />
           </a>
-          <a href='#' aria-label='X (Twitter)'>
-            <IconX />
-          </a>
-          <a href='#' aria-label='WhatsApp'>
-            <IconWhatsapp />
+          <a href='mailto:themoistureconference@gmail.com' aria-label='Email'>
+            <IconMail />
           </a>
         </div>
       </RevealV3>
