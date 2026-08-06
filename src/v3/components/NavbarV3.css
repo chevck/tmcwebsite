@@ -39,7 +39,7 @@
 
 .v3-navbar-mark {
   width: auto;
-  height: 15px;
+  height: 25px;
   flex-shrink: 0;
 }
 
@@ -88,7 +88,9 @@
   background: var(--v3-glass-strong);
   color: var(--v3-ink);
   cursor: pointer;
-  transition: background-color 0.4s var(--v3-ease-soft), transform 0.5s var(--v3-ease);
+  transition:
+    background-color 0.4s var(--v3-ease-soft),
+    transform 0.5s var(--v3-ease);
 }
 
 .v3-navbar-theme:hover {
@@ -121,7 +123,9 @@
   height: 1.4px;
   background: var(--v3-ink);
   border-radius: 2px;
-  transition: transform 0.5s var(--v3-ease), opacity 0.3s var(--v3-ease);
+  transition:
+    transform 0.5s var(--v3-ease),
+    opacity 0.3s var(--v3-ease);
   position: absolute;
 }
 
@@ -167,7 +171,9 @@
   background: var(--v3-glass-strong);
   color: var(--v3-ink);
   cursor: pointer;
-  transition: background-color 0.4s var(--v3-ease-soft), transform 0.5s var(--v3-ease);
+  transition:
+    background-color 0.4s var(--v3-ease-soft),
+    transform 0.5s var(--v3-ease);
 }
 
 .v3-navbar-close:hover {
