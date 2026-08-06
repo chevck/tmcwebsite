@@ -6,6 +6,7 @@ import App from './App.jsx'
 import AppV2 from './v2/AppV2.jsx'
 import AppV3 from './v3/AppV3.jsx'
 import AppV4 from './v4/AppV4.jsx'
+import RSVPListV3 from './v3/pages/RSVPListV3.jsx'
 import ContactWidget from './components/ContactWidget.jsx'
 
 createRoot(document.getElementById('root')).render(
@@ -17,6 +18,8 @@ createRoot(document.getElementById('root')).render(
         <Route path="/v2" element={<AppV2 />} />
         <Route path="/v3" element={<App />} />
         <Route path="/v4" element={<AppV4 />} />
+        {/* Unlisted on purpose — not linked from any nav/footer. Direct-URL only. */}
+        <Route path="/rsvp-men" element={<RSVPListV3 />} />
       </Routes>
       <ContactWidget />
     </BrowserRouter>
