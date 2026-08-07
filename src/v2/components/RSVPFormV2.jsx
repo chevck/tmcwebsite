@@ -32,9 +32,7 @@ function validate(values) {
 
   if (!values.fullName.trim()) errors.fullName = "Please enter your full name.";
 
-  if (!values.email.trim()) {
-    errors.email = "Please enter your email address.";
-  } else if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(values.email.trim())) {
+  if (values.email.trim() && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(values.email.trim())) {
     errors.email = "Enter a valid email address.";
   }
 
@@ -69,7 +67,10 @@ export default function RSVPFormV2() {
 
     const nextErrors = validate(values);
     setErrors(nextErrors);
-    if (Object.keys(nextErrors).length > 0) return;
+    if (Object.keys(nextErrors).length > 0) {
+      setSubmitting(false);
+      return;
+    }
 
     setSubmitting(true);
 
@@ -149,7 +150,7 @@ export default function RSVPFormV2() {
 
               <div className='v2-rsvp-row'>
                 <div className='v2-rsvp-field'>
-                  <label htmlFor='v2-email'>Email address</label>
+                  <label htmlFor='v2-email'>If you have an email address, enter it</label>
                   <input
                     id='v2-email'
                     type='email'

@@ -89,6 +89,11 @@
   font-weight: 500;
 }
 
+.v3-rsvp-submit-error {
+  display: block;
+  text-align: center;
+}
+
 .v3-rsvp-submit {
   margin-top: 6px;
   justify-content: space-between;

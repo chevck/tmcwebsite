@@ -33,9 +33,7 @@ function validate(values) {
 
   if (!values.fullName.trim()) errors.fullName = "Please enter your full name.";
 
-  if (!values.email.trim()) {
-    errors.email = "Please enter your email address.";
-  } else if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(values.email.trim())) {
+  if (values.email.trim() && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(values.email.trim())) {
     errors.email = "Enter a valid email address.";
   }
 
@@ -59,6 +57,7 @@ export default function RSVPV3() {
   const [errors, setErrors] = useState({});
   const [submitting, setSubmitting] = useState(false);
   const [submitted, setSubmitted] = useState(false);
+  const [submitError, setSubmitError] = useState("");
 
   function update(field, value) {
     setValues((prev) => ({ ...prev, [field]: value }));
@@ -70,19 +69,29 @@ export default function RSVPV3() {
 
     const nextErrors = validate(values);
     setErrors(nextErrors);
-    if (Object.keys(nextErrors).length > 0) return;
-    await submitRSVP(values);
-    setSubmitting(true);
-
-    window.setTimeout(() => {
+    if (Object.keys(nextErrors).length > 0) {
       setSubmitting(false);
+      return;
+    }
+
+    setSubmitting(true);
+    setSubmitError("");
+
+    try {
+      await submitRSVP(values);
       setSubmitted(true);
-    }, 600);
+    } catch (error) {
+      console.error("RSVP submission failed:", error);
+      setSubmitError("Something went wrong sending your RSVP. Please try again.");
+    } finally {
+      setSubmitting(false);
+    }
   }
 
   function reset() {
     setValues(EMPTY_FORM);
     setErrors({});
+    setSubmitError("");
     setSubmitted(false);
   }
 
@@ -159,7 +168,7 @@ export default function RSVPV3() {
 
                   <div className='v3-rsvp-row'>
                     <div className='v3-rsvp-field'>
-                      <label htmlFor='v3-email'>Email address</label>
+                      <label htmlFor='v3-email'>If you have an email address, enter it</label>
                       <input
                         id='v3-email'
                         type='email'
@@ -229,6 +238,12 @@ export default function RSVPV3() {
                         </span>
                       )}
                     </div>
+                  )}
+
+                  {submitError && (
+                    <span className='v3-rsvp-error v3-rsvp-submit-error'>
+                      {submitError}
+                    </span>
                   )}
 
                   <MagneticButton
