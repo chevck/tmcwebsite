@@ -34,7 +34,7 @@ export default function Story() {
           <p>
             <strong>THE MOISTURE CONFERENCE</strong> exists to interrupt that. Once a
             year, we gather men aged 16 to 24 &mdash; brothers, mentors, men who&rsquo;ve
-            stood exactly where we&rsquo;re standing &mdash; for a Friday afternoon of
+            stood exactly where we&rsquo;re standing &mdash; for a Friday morning of
             honest, unfiltered conversation about the ground beneath our feet. Not to
             perform. Not to pretend. To get the moisture we&rsquo;ve been lacking, so
             what&rsquo;s planted in us can actually grow.
