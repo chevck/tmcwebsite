@@ -40,7 +40,7 @@ export default function Hero() {
           style={{ animationDelay: "270ms" }}
         >
           <a href='#rsvp' className='btn btn-primary'>
-            RSVP &mdash; It&rsquo;s Free
+            Register &mdash; It&rsquo;s Free
             <IconArrowRight />
           </a>
           <a href='#story' className='btn btn-outline'>

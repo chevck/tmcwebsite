@@ -45,11 +45,11 @@ export default function EventDetails() {
         <Reveal as="div" className="event-note" delay={120}>
           <p>
             Free to attend. Open to all young men ages 16&ndash;24. Seats are limited,
-            so RSVP secures your spot.
+            so registering secures your spot.
           </p>
           <div className="event-note-actions">
             <a href="#rsvp" className="btn btn-primary">
-              RSVP Now
+              Register Now
               <IconArrowRight />
             </a>
             <a

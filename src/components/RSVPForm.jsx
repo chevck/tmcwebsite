@@ -81,7 +81,7 @@ export default function RSVPForm() {
       setSubmitted(true)
     } catch (error) {
       console.error('RSVP submission failed:', error)
-      setSubmitError("Something went wrong sending your RSVP. Please try again.")
+      setSubmitError("Something went wrong sending your registration. Please try again.")
     } finally {
       setSubmitting(false)
     }
@@ -120,7 +120,7 @@ export default function RSVPForm() {
                 Ibadan. Keep an eye on your email for updates before the day.
               </p>
               <button type="button" className="btn btn-outline" onClick={reset}>
-                RSVP Another Person
+                Register Another Person
               </button>
             </div>
           ) : (
@@ -205,7 +205,7 @@ export default function RSVPForm() {
               {submitError && <span className="rsvp-error rsvp-submit-error">{submitError}</span>}
 
               <button type="submit" className="btn btn-primary btn-block" disabled={submitting}>
-                {submitting ? 'Submitting…' : 'RSVP Now'}
+                {submitting ? 'Submitting…' : 'Register Now'}
                 {!submitting && <IconArrowRight />}
               </button>
             </form>

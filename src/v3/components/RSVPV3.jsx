@@ -82,7 +82,7 @@ export default function RSVPV3() {
       setSubmitted(true);
     } catch (error) {
       console.error("RSVP submission failed:", error);
-      setSubmitError("Something went wrong sending your RSVP. Please try again.");
+      setSubmitError("Something went wrong sending your registration. Please try again.");
     } finally {
       setSubmitting(false);
     }
@@ -137,7 +137,7 @@ export default function RSVPV3() {
                     className='v3-btn v3-btn-ghost'
                     onClick={reset}
                   >
-                    RSVP Another Person
+                    Register Another Person
                   </button>
                 </motion.div>
               ) : (
@@ -252,7 +252,7 @@ export default function RSVPV3() {
                     className='v3-btn v3-btn-primary v3-rsvp-submit'
                     disabled={submitting}
                   >
-                    {submitting ? "Submitting…" : "RSVP Now"}
+                    {submitting ? "Submitting…" : "Register Now"}
                     <span className='v3-btn-icon'>
                       <IconArrowUpRight />
                     </span>

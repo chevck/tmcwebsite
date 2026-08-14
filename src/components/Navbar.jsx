@@ -48,7 +48,7 @@ export default function Navbar() {
         </nav>
 
         <a href="#rsvp" className="btn btn-primary navbar-cta">
-          RSVP
+          Register
         </a>
 
         <button
@@ -76,7 +76,7 @@ export default function Navbar() {
               </a>
             ))}
             <a href="#rsvp" className="btn btn-primary btn-block" onClick={() => setOpen(false)}>
-              RSVP
+              Register
             </a>
           </nav>
         </div>

@@ -16,7 +16,7 @@ export default function StepsV2() {
             <div className="v2-step-icon v2-step-icon-coral">
               <IconCheck />
             </div>
-            <h3>RSVP Your Seat</h3>
+            <h3>Register Your Seat</h3>
             <p>Fill the form below. It&rsquo;s free, it takes a minute, and it holds your spot.</p>
           </RevealV2>
 

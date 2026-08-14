@@ -26,7 +26,7 @@ export default function StepsV3() {
               <div className='v3-step-icon'>
                 <IconCheck />
               </div>
-              <h3>RSVP your seat</h3>
+              <h3>Register your seat</h3>
               <p>
                 Fill the form below. Free, takes a minute, holds your spot in
                 the room.

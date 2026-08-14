@@ -43,7 +43,7 @@ export default function EventV3() {
 
               <p className='v3-event-note'>
                 Free to attend. Open to all young men ages 16-24. Seats are
-                limited, so RSVP secures your spot.
+                limited, so registering secures your spot.
               </p>
 
               <div className='v3-event-actions'>
@@ -52,7 +52,7 @@ export default function EventV3() {
                   href='#rsvp'
                   className='v3-btn v3-btn-primary'
                 >
-                  RSVP Now
+                  Register Now
                   <span className='v3-btn-icon'>
                     <IconArrowUpRight />
                   </span>

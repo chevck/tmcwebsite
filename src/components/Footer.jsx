@@ -9,7 +9,7 @@ const LINKS = [
   { href: '#themes', label: 'Themes' },
   { href: '#speakers', label: 'Speakers' },
   { href: '#event', label: 'Event Info' },
-  { href: '#rsvp', label: 'RSVP' },
+  { href: '#rsvp', label: 'Register' },
 ]
 
 export default function Footer() {

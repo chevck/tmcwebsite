@@ -36,12 +36,12 @@ export default function EventStripV2() {
 
               <p className="v2-eventstrip-note">
                 Free to attend. Open to all young men ages 16&ndash;24. Seats are
-                limited &mdash; RSVP secures yours.
+                limited &mdash; registering secures yours.
               </p>
 
               <div className="v2-eventstrip-actions">
                 <MagneticButton as="a" href="#rsvp" className="v2-btn v2-btn-coral v2-btn-with-icon">
-                  RSVP Now
+                  Register Now
                   <span className="v2-btn-icon">
                     <IconArrowUpRight />
                   </span>

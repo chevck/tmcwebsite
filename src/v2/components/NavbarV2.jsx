@@ -42,7 +42,7 @@ export default function NavbarV2() {
         </nav>
 
         <MagneticButton as="a" href="#rsvp" className="v2-btn v2-btn-coral v2-btn-with-icon v2-navbar-cta">
-          RSVP
+          Register
           <span className="v2-btn-icon">
             <IconArrowUpRight />
           </span>
@@ -72,7 +72,7 @@ export default function NavbarV2() {
               className="v2-btn v2-btn-coral v2-btn-block"
               onClick={() => setOpen(false)}
             >
-              RSVP
+              Register
             </a>
             <Link to="/v3" className="v2-navbar-switch" onClick={() => setOpen(false)}>
               ← Back to the classic edition

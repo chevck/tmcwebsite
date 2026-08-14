@@ -26,7 +26,7 @@ export default function RSVPListV3() {
   const [error, setError] = useState(null)
 
   useEffect(() => {
-    document.title = 'RSVP List · The Moisture Conference'
+    document.title = 'Registrations · The Moisture Conference'
 
     const q = query(collection(db, RSVP_COLLECTION), orderBy('createdAt', 'desc'))
     const unsubscribe = onSnapshot(
@@ -51,13 +51,13 @@ export default function RSVPListV3() {
           <h1>Who&rsquo;s coming.</h1>
           <p className="v3-rsvp-list-count">
             {entries === null ? '—' : entries.length}
-            <span> {entries?.length === 1 ? 'person has' : 'people have'} RSVP&rsquo;d so far</span>
+            <span> {entries?.length === 1 ? 'person has' : 'people have'} registered so far</span>
           </p>
         </header>
 
         {error && (
           <div className="v3-rsvp-list-state v3-rsvp-list-error">
-            Couldn&rsquo;t load RSVPs: {error}
+            Couldn&rsquo;t load registrations: {error}
           </div>
         )}
 
@@ -66,7 +66,7 @@ export default function RSVPListV3() {
         )}
 
         {!error && entries !== null && entries.length === 0 && (
-          <div className="v3-rsvp-list-state">No RSVPs yet.</div>
+          <div className="v3-rsvp-list-state">No registrations yet.</div>
         )}
 
         {!error && entries !== null && entries.length > 0 && (
@@ -79,7 +79,7 @@ export default function RSVPListV3() {
                     <th>Email</th>
                     <th>Phone</th>
                     <th>Region</th>
-                    <th>RSVP&rsquo;d</th>
+                    <th>Registered</th>
                   </tr>
                 </thead>
                 <tbody>
@@ -91,7 +91,7 @@ export default function RSVPListV3() {
                       <td data-label="Region">
                         {entry.region === 'Other' ? entry.otherRegion : entry.region}
                       </td>
-                      <td data-label="RSVP'd">{formatWhen(entry.createdAt)}</td>
+                      <td data-label="Registered">{formatWhen(entry.createdAt)}</td>
                     </tr>
                   ))}
                 </tbody>

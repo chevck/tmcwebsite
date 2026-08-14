@@ -125,7 +125,7 @@ export default function RSVPFormV2() {
                 className='v2-btn v2-btn-mint v2-btn-with-icon'
                 onClick={reset}
               >
-                RSVP Another Person
+                Register Another Person
                 <span className='v2-btn-icon'>
                   <IconArrowUpRight />
                 </span>
@@ -226,7 +226,7 @@ export default function RSVPFormV2() {
                 className='v2-btn v2-btn-coral v2-btn-block v2-btn-with-icon'
                 disabled={submitting}
               >
-                {submitting ? "Submitting…" : "RSVP Now"}
+                {submitting ? "Submitting…" : "Register Now"}
                 <span className='v2-btn-icon'>
                   <IconArrowUpRight />
                 </span>

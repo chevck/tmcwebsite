@@ -77,7 +77,7 @@ export default function NavbarV3({
             href='#rsvp'
             className='v3-btn v3-btn-primary v3-navbar-cta'
           >
-            RSVP
+            Register
             <span className='v3-btn-icon'>
               <IconArrowUpRight />
             </span>
@@ -168,7 +168,7 @@ export default function NavbarV3({
                 variants={linkVariants}
                 onClick={() => setOpen(false)}
               >
-                RSVP &middot; It&rsquo;s Free
+                Register &middot; It&rsquo;s Free
                 <span className='v3-btn-icon'>
                   <IconArrowUpRight />
                 </span>

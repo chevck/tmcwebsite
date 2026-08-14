@@ -38,7 +38,7 @@ export default function HeroV2() {
 
         <div className="v2-hero-actions v2-rise-in" style={{ animationDelay: '320ms' }}>
           <MagneticButton as="a" href="#rsvp" className="v2-btn v2-btn-coral v2-btn-with-icon">
-            RSVP &mdash; Join The Story
+            Register &mdash; Join The Story
             <span className="v2-btn-icon">
               <IconArrowUpRight />
             </span>

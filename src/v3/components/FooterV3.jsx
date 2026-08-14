@@ -11,7 +11,7 @@ const LINKS = [
   { href: "#trail", label: "The Streams" },
   { href: "#mentors", label: "The Voices" },
   { href: "#event", label: "The Gathering" },
-  { href: "#rsvp", label: "RSVP" },
+  { href: "#rsvp", label: "Register" },
 ];
 
 export default function FooterV3() {

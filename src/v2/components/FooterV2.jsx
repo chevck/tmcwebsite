@@ -8,7 +8,7 @@ const LINKS = [
   { href: '#trail', label: 'The Trail' },
   { href: '#mentors', label: 'Mentors' },
   { href: '#event', label: 'Event Info' },
-  { href: '#rsvp', label: 'RSVP' },
+  { href: '#rsvp', label: 'Register' },
 ]
 
 export default function FooterV2() {

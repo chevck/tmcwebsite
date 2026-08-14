@@ -46,7 +46,7 @@ export default function NavbarV4() {
           href='#rsvp'
           className='v4-btn v4-btn-primary v4-navbar-cta'
         >
-          RSVP
+          Register
           <ArrowUpRight weight='regular' />
         </MagneticButton>
 
@@ -83,7 +83,7 @@ export default function NavbarV4() {
               className='v4-btn v4-btn-primary v4-btn-block'
               onClick={() => setOpen(false)}
             >
-              RSVP
+              Register
               <ArrowUpRight weight='regular' />
             </a>
             <div className='v4-navbar-switches'>

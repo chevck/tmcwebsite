@@ -54,7 +54,7 @@ export default function HeroV3() {
               href='#rsvp'
               className='v3-btn v3-btn-primary'
             >
-              RSVP &middot; It&rsquo;s Free
+              Register &middot; It&rsquo;s Free
               <span className='v3-btn-icon'>
                 <IconArrowUpRight />
               </span>

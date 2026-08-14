@@ -98,7 +98,7 @@ export default function FormV4() {
             Tell us who is coming.
           </RevealV4>
           <RevealV4 as="p" className="v4-form-lede" delay={120}>
-            Free to attend. Seats are limited, and RSVP secures yours.
+            Free to attend. Seats are limited, and registering secures yours.
           </RevealV4>
         </div>
 
@@ -112,7 +112,7 @@ export default function FormV4() {
                 Ibadan. Keep an eye on your email for updates before the day.
               </p>
               <button type="button" className="v4-btn v4-btn-ghost" onClick={reset}>
-                RSVP another person
+                Register another person
               </button>
             </div>
           ) : (
@@ -198,7 +198,7 @@ export default function FormV4() {
                 className="v4-btn v4-btn-primary v4-btn-block"
                 disabled={submitting}
               >
-                {submitting ? 'Submitting' : 'RSVP'}
+                {submitting ? 'Submitting' : 'Register'}
                 <ArrowUpRight weight="regular" />
               </MagneticButton>
             </form>

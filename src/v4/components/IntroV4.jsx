@@ -22,7 +22,7 @@ export default function IntroV4() {
 
         <RevealV4 as="div" className="v4-intro-actions" delay={210}>
           <MagneticButton as="a" href="#rsvp" className="v4-btn v4-btn-primary">
-            RSVP
+            Register
             <ArrowUpRight weight="regular" />
           </MagneticButton>
           <a href="#vision" className="v4-btn v4-btn-ghost">
