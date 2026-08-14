@@ -30,6 +30,15 @@ const MENTORS = [
     revealed: false,
   },
   {
+    name: "Emmanuel Omiwole",
+    topic: "Grit / Drive",
+    tone: "emerald",
+    tilt: -2,
+    photo: gritDriveAvatar,
+    revealed: true,
+    justRevealed: true,
+  },
+  {
     name: "David Ohi",
     topic: "Identity / Purpose",
     tone: "emerald",
@@ -44,15 +53,6 @@ const MENTORS = [
     tilt: 2.5,
     photo: speakerRelationshipPhoto,
     revealed: true,
-  },
-  {
-    name: "Emmanuel Omiwole",
-    topic: "Grit / Drive",
-    tone: "emerald",
-    tilt: -2,
-    photo: gritDriveAvatar,
-    revealed: true,
-    justRevealed: true,
   },
   {
     name: "Excellence Oyeniran",
