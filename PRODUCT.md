@@ -22,7 +22,7 @@ Not a commercial product. Its point of difference is tone and craft: a youth-fai
 
 - The event: Friday, August 28, 2026, 12:00 PM, University of Ibadan. Free, open to men ages 16-24, seats limited.
 - Central scripture and thesis: Luke 8:6 (KJV), the seed that withered "because it lacked moisture." The dry-ground/growth metaphor runs through every edition's copy and visuals.
-- Six confirmed mentors/speakers, each paired with one discussion topic: Ifeoluwa Ogunsanya (Vision), Olatunde Fafolahan (Faith), David Ohi (Identity/Purpose), Enioluwa Odunjo (Relationships), Emmanuel Omiwale (Grit/Drive/Passion), Excellence Oyeniran (Values).
+- Six confirmed mentors/speakers, each paired with one discussion topic: Ifeoluwa Ogunsanya (Vision), Olatunde Fafolahan (Faith), David Ohi (Identity/Purpose), Enioluwa Odunjo (Relationships), Emmanuel Omiwale (Grit/Drive), Excellence Oyeniran (Values).
 - Four parallel front-end editions exist right now, cross-linked to each other via footer. Confirmed: this is a deliberate comparison exercise, and one edition will eventually be chosen as the real site with the others retired. Which one, and on what timeline, is undecided.
 - RSVP forms currently validate input and simulate success client-side only; no submission is persisted anywhere yet.
 - A Firebase project (`themoistureconference`) and Firestore/Realtime Database are provisioned at the infrastructure level (`firebase.json`, `firestore.rules`, `database.rules.json`) but not yet called from any edition's code. Netlify is the configured deploy target (`netlify.toml`, SPA redirect already set up).

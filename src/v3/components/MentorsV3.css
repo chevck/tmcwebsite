@@ -6,6 +6,58 @@
 
 .v3-mentor-card {
   cursor: default;
+  position: relative;
+}
+
+/* ---------- newly revealed: draws the eye to the latest announcement ---------- */
+
+.v3-mentor-card-new {
+  animation: v3-mentor-new-pulse 2.6s ease-in-out infinite;
+}
+
+.v3-mentor-card-new-amber {
+  --v3-mentor-new-glow: rgba(242, 178, 99, 0.55);
+}
+
+.v3-mentor-card-new-emerald {
+  --v3-mentor-new-glow: rgba(85, 217, 163, 0.55);
+}
+
+@keyframes v3-mentor-new-pulse {
+  0%,
+  100% {
+    box-shadow: 0 0 0 0 var(--v3-mentor-new-glow);
+  }
+  50% {
+    box-shadow: 0 0 0 9px transparent;
+  }
+}
+
+.v3-mentor-card-new-badge {
+  position: absolute;
+  top: -14px;
+  right: 22px;
+  z-index: 2;
+  padding: 6px 14px;
+  border-radius: 999px;
+  font-family: var(--v3-font-display);
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  white-space: nowrap;
+  box-shadow: 0 8px 20px -8px rgba(0, 0, 0, 0.5);
+  transform: rotate(-4deg);
+}
+
+.v3-mentor-card-new-amber .v3-mentor-card-new-badge {
+  background: var(--v3-amber);
+  color: #201304;
+}
+
+.v3-mentor-card-new-emerald .v3-mentor-card-new-badge {
+  background: var(--v3-emerald);
+  color: #0b2318;
 }
 
 .v3-mentor-card-core {

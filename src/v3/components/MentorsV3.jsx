@@ -1,6 +1,7 @@
 import RevealV3 from "./RevealV3.jsx";
 import speakerRelationshipPhoto from "../../assets/speaker-relationship.png";
 import hostAvatar from "../../assets/host/host-avatar.jpg";
+import gritDriveAvatar from "../../assets/mentors/grit-drive-avatar.jpg";
 import "./MentorsV3.css";
 
 // Drop a mentor's photo in src/assets/mentors/, import it here, and set it
@@ -46,11 +47,12 @@ const MENTORS = [
   },
   {
     name: "Emmanuel Omiwole",
-    topic: "Grit / Drive / Passion",
+    topic: "Grit / Drive",
     tone: "emerald",
     tilt: -2,
-    photo: null,
-    revealed: false,
+    photo: gritDriveAvatar,
+    revealed: true,
+    justRevealed: true,
   },
   {
     name: "Excellence Oyeniran",
@@ -92,18 +94,31 @@ export default function MentorsV3() {
           {MENTORS.map((mentor, index) => (
             <RevealV3
               as='div'
-              className={`v3-bezel v3-mentor-card ${mentor.revealed ? '' : 'v3-mentor-card-veiled'}`}
+              className={[
+                "v3-bezel",
+                "v3-mentor-card",
+                !mentor.revealed && "v3-mentor-card-veiled",
+                mentor.justRevealed &&
+                  `v3-mentor-card-new v3-mentor-card-new-${mentor.tone}`,
+              ]
+                .filter(Boolean)
+                .join(" ")}
               key={mentor.name}
               delay={(index % 3) * 90}
               style={{ rotate: mentor.tilt }}
               whileHover={{ rotate: 0, y: -6 }}
             >
+              {mentor.justRevealed && (
+                <span className='v3-mentor-card-new-badge'>Just Revealed</span>
+              )}
               <div className='v3-bezel-core v3-mentor-card-core'>
                 <div
                   className='v3-mentor-card-identity'
                   aria-hidden={mentor.revealed ? undefined : true}
                 >
-                  <div className={`v3-mentor-ring v3-mentor-ring-${mentor.tone}`}>
+                  <div
+                    className={`v3-mentor-ring v3-mentor-ring-${mentor.tone}`}
+                  >
                     {mentor.photo ? (
                       <img
                         src={mentor.photo}
@@ -122,7 +137,9 @@ export default function MentorsV3() {
                 {!mentor.revealed && (
                   <div className='v3-mentor-veil'>
                     <span className='v3-mentor-veil-badge'>Revealing Soon</span>
-                    <span className='v3-sr-only'>A mentor still to be announced.</span>
+                    <span className='v3-sr-only'>
+                      A mentor still to be announced.
+                    </span>
                   </div>
                 )}
               </div>

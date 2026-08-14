@@ -17,9 +17,9 @@ import FooterV3 from "./components/FooterV3.jsx";
 const THEME_STORAGE_KEY = "v3-theme";
 
 function getInitialTheme() {
-  if (typeof window === "undefined") return "light";
+  if (typeof window === "undefined") return "dark";
   const saved = window.localStorage.getItem(THEME_STORAGE_KEY);
-  return saved === "dark" ? "dark" : "light";
+  return saved === "light" ? "light" : "dark";
 }
 
 export default function AppV3() {

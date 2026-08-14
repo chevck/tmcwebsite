@@ -40,7 +40,7 @@ const STOPS = [
   },
   {
     icon: IconMountain,
-    tag: "Grit / Drive / Passion",
+    tag: "Grit / Drive",
     tone: "amber",
     span: "v3-trail-tile-sm",
     text: "What it takes to keep showing up when motivation runs out and the work gets hard.",

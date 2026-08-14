@@ -37,7 +37,7 @@ const linkVariants = {
 };
 
 export default function NavbarV3({
-  theme = "light",
+  theme = "dark",
   onToggleTheme,
   thunderEnabled = false,
   onToggleThunder,
