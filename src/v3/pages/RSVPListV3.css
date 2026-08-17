@@ -11,7 +11,7 @@
 }
 
 .v3-rsvp-list-head {
-  margin-bottom: 40px;
+  margin-bottom: 48px;
 }
 
 .v3-rsvp-list-head h1 {
@@ -19,8 +19,21 @@
   font-size: clamp(32px, 5vw, 48px);
 }
 
+.v3-rsvp-list-section {
+  margin-top: 56px;
+}
+
+.v3-rsvp-list-section:first-of-type {
+  margin-top: 0;
+}
+
+.v3-rsvp-list-section h2 {
+  font-size: clamp(22px, 3.2vw, 28px);
+}
+
 .v3-rsvp-list-count {
   margin-top: 14px;
+  margin-bottom: 24px;
   font-family: var(--v3-font-display);
   font-size: clamp(28px, 4vw, 36px);
   font-weight: 600;
