@@ -2,6 +2,7 @@ import RevealV3 from "./RevealV3.jsx";
 import speakerRelationshipPhoto from "../../assets/speaker-relationship.png";
 import hostAvatar from "../../assets/host/host-avatar.jpg";
 import gritDriveAvatar from "../../assets/mentors/grit-drive-avatar.jpg";
+import identityAvatar from "../../assets/mentors/identity-avatar.jpg";
 import "./MentorsV3.css";
 
 // Drop a mentor's photo in src/assets/mentors/, import it here, and set it
@@ -36,15 +37,15 @@ const MENTORS = [
     tilt: -2,
     photo: gritDriveAvatar,
     revealed: true,
-    justRevealed: true,
   },
   {
     name: "David Ohi",
     topic: "Identity / Purpose",
     tone: "emerald",
     tilt: -1.5,
-    photo: null,
-    revealed: false,
+    photo: identityAvatar,
+    revealed: true,
+    justRevealed: true,
   },
   {
     name: "Enioluwa Odunjo",
