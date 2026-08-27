@@ -104,7 +104,7 @@ export default function FormV4() {
           <RevealV4 as="p" className="v4-form-lede" delay={120}>
             {REGISTRATION_OPEN
               ? 'Free to attend. Seats are limited, and registering secures yours.'
-              : "We've closed registration for THE MOISTURE CONFERENCE. Thank you to everyone who signed up — we'll see you tomorrow, 28th August, 2026."}
+              : "We've closed registration for THE MOISTURE CONFERENCE. Thank you to everyone who signed up — we'll see you today, 28th August, 2026."}
           </RevealV4>
         </div>
 
@@ -115,11 +115,11 @@ export default function FormV4() {
               <h3>Registration is closed.</h3>
               <p>
                 Thank you to everyone who signed up. We can&rsquo;t wait to
-                see you tomorrow, 28th August, 2026.
+                see you today, 28th August, 2026.
               </p>
               <p className="v4-form-closed-note">
                 We&rsquo;ve emailed everyone who registered with
-                tomorrow&rsquo;s venue details &mdash; please check your
+                today&rsquo;s venue details &mdash; please check your
                 inbox (and spam folder) if you haven&rsquo;t seen it.
               </p>
             </div>

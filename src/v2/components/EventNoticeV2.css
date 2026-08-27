@@ -1,0 +1,83 @@
+.v2-event-notice-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 60;
+  background: rgba(58, 46, 34, 0.5);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+}
+
+.v2-event-notice-card {
+  position: relative;
+  width: 100%;
+  max-width: 420px;
+  background: var(--v2-paper);
+  border: 2.5px solid var(--v2-ink);
+  border-radius: 28px;
+  padding: 40px 32px 32px;
+  box-shadow: 0 14px 0 -2px rgba(58, 46, 34, 0.12);
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.v2-event-notice-close {
+  position: absolute;
+  top: 14px;
+  right: 14px;
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  border: 2px solid var(--v2-ink);
+  background: var(--v2-cream);
+  color: var(--v2-ink);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+
+.v2-event-notice-close svg {
+  width: 14px;
+  height: 14px;
+}
+
+.v2-event-notice-icon {
+  width: 52px;
+  height: 52px;
+  border-radius: 50%;
+  background: var(--v2-butter);
+  border: 2.5px solid var(--v2-ink);
+  color: var(--v2-ink);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 20px;
+}
+
+.v2-event-notice-icon svg {
+  width: 22px;
+  height: 22px;
+}
+
+.v2-event-notice-card h3 {
+  font-size: 22px;
+  margin-bottom: 12px;
+}
+
+.v2-event-notice-card p {
+  color: var(--v2-ink-soft);
+  margin-bottom: 26px;
+  font-size: 15px;
+}
+
+@media (max-width: 480px) {
+  .v2-event-notice-card {
+    padding: 34px 22px 26px;
+  }
+}

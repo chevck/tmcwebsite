@@ -120,7 +120,7 @@ export default function RSVPV3() {
           <p>
             {REGISTRATION_OPEN
               ? "Free to attend. Tell us who you are and where you’re coming from. We’ll take it from there."
-              : "We’ve closed registration for THE MOISTURE CONFERENCE. Thank you to everyone who signed up — we’ll see you tomorrow, 28th August, 2026."}
+              : "We’ve closed registration for THE MOISTURE CONFERENCE. Thank you to everyone who signed up — we’ll see you today, 28th August, 2026."}
           </p>
         </RevealV3>
 
@@ -141,11 +141,11 @@ export default function RSVPV3() {
                   <h3>Registration is closed.</h3>
                   <p>
                     Thank you to everyone who signed up. We can&rsquo;t wait to
-                    see you tomorrow, 28th August, 2026.
+                    see you today, 28th August, 2026.
                   </p>
                   <p className='v3-rsvp-closed-note'>
                     We&rsquo;ve emailed everyone who registered with
-                    tomorrow&rsquo;s venue details — please check your inbox
+                    today&rsquo;s venue details — please check your inbox
                     (and spam folder) if you haven&rsquo;t seen it.
                   </p>
                 </motion.div>

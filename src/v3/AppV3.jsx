@@ -3,6 +3,7 @@ import { useScroll } from "framer-motion";
 import "./v3.css";
 import AmbientField from "./components/AmbientField.jsx";
 import LightningFlash from "./components/LightningFlash.jsx";
+import EventNoticeV3 from "./components/EventNoticeV3.jsx";
 import NavbarV3 from "./components/NavbarV3.jsx";
 import HeroV3 from "./components/HeroV3.jsx";
 import LegendV3 from "./components/LegendV3.jsx";
@@ -60,6 +61,7 @@ export default function AppV3() {
 
   return (
     <div className='v3-page' data-theme={theme}>
+      <EventNoticeV3 />
       <AmbientField progress={scrollYProgress} />
       <LightningFlash
         progress={scrollYProgress}

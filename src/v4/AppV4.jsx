@@ -1,5 +1,6 @@
 import { useEffect } from 'react'
 import './v4.css'
+import EventNoticeV4 from './components/EventNoticeV4.jsx'
 import NavbarV4 from './components/NavbarV4.jsx'
 import IntroV4 from './components/IntroV4.jsx'
 import SpeakersV4 from './components/SpeakersV4.jsx'
@@ -16,6 +17,7 @@ export default function AppV4() {
 
   return (
     <div className="v4-page">
+      <EventNoticeV4 />
       <NavbarV4 />
       <main>
         <IntroV4 />

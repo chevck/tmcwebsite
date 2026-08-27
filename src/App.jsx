@@ -1,5 +1,6 @@
 import { useEffect } from 'react'
 import Navbar from './components/Navbar.jsx'
+import EventNotice from './components/EventNotice.jsx'
 import Hero from './components/Hero.jsx'
 import Story from './components/Story.jsx'
 import Themes from './components/Themes.jsx'
@@ -15,6 +16,7 @@ function App() {
 
   return (
     <>
+      <EventNotice />
       <Navbar />
       <main>
         <Hero />

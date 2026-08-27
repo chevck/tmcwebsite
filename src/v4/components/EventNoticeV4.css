@@ -1,0 +1,68 @@
+.v4-event-notice-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 60;
+  background: rgba(23, 22, 28, 0.45);
+  backdrop-filter: blur(6px);
+  -webkit-backdrop-filter: blur(6px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+}
+
+.v4-event-notice-card {
+  position: relative;
+  width: 100%;
+  max-width: 420px;
+  padding: 40px 32px 32px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.v4-event-notice-close {
+  position: absolute;
+  top: 14px;
+  right: 14px;
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  border: 1px solid var(--v4-line);
+  background: var(--v4-paper);
+  color: var(--v4-ink);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+
+.v4-event-notice-icon {
+  width: 52px;
+  height: 52px;
+  border-radius: 50%;
+  background: var(--v4-cobalt-soft);
+  color: var(--v4-cobalt);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 20px;
+}
+
+.v4-event-notice-card h3 {
+  font-size: 22px;
+  margin-bottom: 12px;
+}
+
+.v4-event-notice-card p {
+  color: var(--v4-ink-soft);
+  margin-bottom: 26px;
+  font-size: 15px;
+}
+
+@media (max-width: 480px) {
+  .v4-event-notice-card {
+    padding: 34px 22px 26px;
+  }
+}

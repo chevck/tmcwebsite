@@ -1,5 +1,6 @@
 import { useEffect } from 'react'
 import './v2.css'
+import EventNoticeV2 from './components/EventNoticeV2.jsx'
 import NavbarV2 from './components/NavbarV2.jsx'
 import HeroV2 from './components/HeroV2.jsx'
 import LegendV2 from './components/LegendV2.jsx'
@@ -17,6 +18,7 @@ export default function AppV2() {
 
   return (
     <div className="v2-page">
+      <EventNoticeV2 />
       <NavbarV2 />
       <main>
         <HeroV2 />

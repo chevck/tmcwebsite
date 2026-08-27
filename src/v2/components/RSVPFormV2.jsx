@@ -116,7 +116,7 @@ export default function RSVPFormV2() {
               <>
                 We&rsquo;ve closed registration for THE MOISTURE CONFERENCE.
                 Thank you to everyone who signed up &mdash; we&rsquo;ll see
-                you tomorrow, 28th August, 2026.
+                you today, 28th August, 2026.
               </>
             )}
           </p>
@@ -132,11 +132,11 @@ export default function RSVPFormV2() {
               <h3>Registration is closed.</h3>
               <p>
                 Thank you to everyone who signed up. We can&rsquo;t wait to
-                see you tomorrow, 28th August, 2026.
+                see you today, 28th August, 2026.
               </p>
               <p className='v2-rsvp-closed-note'>
                 We&rsquo;ve emailed everyone who registered with
-                tomorrow&rsquo;s venue details &mdash; please check your
+                today&rsquo;s venue details &mdash; please check your
                 inbox (and spam folder) if you haven&rsquo;t seen it.
               </p>
             </div>
