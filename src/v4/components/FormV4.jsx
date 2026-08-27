@@ -1,8 +1,12 @@
 import { useState } from 'react'
-import { ArrowUpRight, CheckCircle } from '@phosphor-icons/react'
+import { ArrowUpRight, CheckCircle, XCircle } from '@phosphor-icons/react'
 import MagneticButton from '../../components/MagneticButton.jsx'
 import RevealV4 from './RevealV4.jsx'
 import './FormV4.css'
+
+// Flip to false to reopen registration — the form is untouched underneath,
+// this just swaps what renders in the card.
+const REGISTRATION_OPEN = false
 
 const REGIONS = [
   'UI',
@@ -92,18 +96,29 @@ export default function FormV4() {
       <div className="v4-container v4-form-inner">
         <div className="v4-form-head">
           <RevealV4 as="p" className="v4-eyebrow">
-            Reserve your seat
+            {REGISTRATION_OPEN ? 'Reserve your seat' : 'Registration closed'}
           </RevealV4>
           <RevealV4 as="h2" delay={60}>
-            Tell us who is coming.
+            {REGISTRATION_OPEN ? 'Tell us who is coming.' : 'Registration is closed.'}
           </RevealV4>
           <RevealV4 as="p" className="v4-form-lede" delay={120}>
-            Free to attend. Seats are limited, and registering secures yours.
+            {REGISTRATION_OPEN
+              ? 'Free to attend. Seats are limited, and registering secures yours.'
+              : "We've closed registration for THE MOISTURE CONFERENCE. Thank you to everyone who signed up — we'll see you tomorrow, 28th August, 2026."}
           </RevealV4>
         </div>
 
         <RevealV4 as="div" className="v4-frame v4-form-card" delay={160}>
-          {submitted ? (
+          {!REGISTRATION_OPEN ? (
+            <div className="v4-form-success v4-form-closed">
+              <XCircle weight="light" size={40} />
+              <h3>Registration is closed.</h3>
+              <p>
+                Thank you to everyone who signed up. We can&rsquo;t wait to
+                see you tomorrow, 28th August, 2026.
+              </p>
+            </div>
+          ) : submitted ? (
             <div className="v4-form-success">
               <CheckCircle weight="light" size={40} />
               <h3>You are in, {values.fullName.trim().split(' ')[0]}.</h3>

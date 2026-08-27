@@ -132,6 +132,11 @@
   height: 28px;
 }
 
+.rsvp-closed-icon {
+  background: var(--soil-tint);
+  color: var(--gold-dark);
+}
+
 .rsvp-success h3 {
   font-size: 24px;
   margin-bottom: 12px;

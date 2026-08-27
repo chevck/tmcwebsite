@@ -4,9 +4,6 @@ import {
   IconArrowUpRight,
   IconCheck,
   IconClose,
-  IconInstagram,
-  IconMail,
-  IconPhone,
 } from "../../components/icons.jsx";
 import MagneticButton from "../../components/MagneticButton.jsx";
 import RevealV3 from "./RevealV3.jsx";
@@ -44,7 +41,10 @@ function validate(values) {
 
   if (!values.fullName.trim()) errors.fullName = "Please enter your full name.";
 
-  if (values.email.trim() && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(values.email.trim())) {
+  if (
+    values.email.trim() &&
+    !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(values.email.trim())
+  ) {
     errors.email = "Enter a valid email address.";
   }
 
@@ -93,7 +93,9 @@ export default function RSVPV3() {
       setSubmitted(true);
     } catch (error) {
       console.error("RSVP submission failed:", error);
-      setSubmitError("Something went wrong sending your registration. Please try again.");
+      setSubmitError(
+        "Something went wrong sending your registration. Please try again.",
+      );
     } finally {
       setSubmitting(false);
     }
@@ -118,7 +120,7 @@ export default function RSVPV3() {
           <p>
             {REGISTRATION_OPEN
               ? "Free to attend. Tell us who you are and where you’re coming from. We’ll take it from there."
-              : "We’ve closed registration for THE MOISTURE CONFERENCE. Thank you to everyone who signed up — we’ll see you on the day."}
+              : "We’ve closed registration for THE MOISTURE CONFERENCE. Thank you to everyone who signed up — we’ll see you tomorrow, 28th August, 2026."}
           </p>
         </RevealV3>
 
@@ -138,8 +140,8 @@ export default function RSVPV3() {
                   </div>
                   <h3>Registration is closed.</h3>
                   <p>
-                    Thank you to everyone who signed up. We can&rsquo;t wait
-                    to see you on the day.
+                    Thank you to everyone who signed up. We can&rsquo;t wait to
+                    see you tomorrow, 28th August, 2026.
                   </p>
                 </motion.div>
               ) : submitted ? (
@@ -158,8 +160,8 @@ export default function RSVPV3() {
                   </h3>
                   <p>
                     We&rsquo;ll see you Friday, August 28th at 11:00 AM,
-                    University of Ibadan. Keep an eye on your email for updates
-                    before the day.
+                    University of Ibadan. If you signed up, details about
+                    location has been sent to your email.
                   </p>
                   <button
                     type='button'
@@ -197,7 +199,9 @@ export default function RSVPV3() {
 
                   <div className='v3-rsvp-row'>
                     <div className='v3-rsvp-field'>
-                      <label htmlFor='v3-email'>If you have an email address, enter it</label>
+                      <label htmlFor='v3-email'>
+                        If you have an email address, enter it
+                      </label>
                       <input
                         id='v3-email'
                         type='email'

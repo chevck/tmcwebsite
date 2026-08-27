@@ -120,6 +120,10 @@
   height: 24px;
 }
 
+.v2-rsvp-closed-icon {
+  background: var(--v2-butter);
+}
+
 .v2-rsvp-success h3 {
   font-size: 24px;
   margin-bottom: 12px;

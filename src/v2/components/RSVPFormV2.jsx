@@ -1,9 +1,13 @@
 import { useState } from "react";
-import { IconArrowUpRight, IconCheck } from "../../components/icons.jsx";
+import { IconArrowUpRight, IconCheck, IconClose } from "../../components/icons.jsx";
 import MagneticButton from "../../components/MagneticButton.jsx";
 import Mascot from "./Mascot.jsx";
 import RevealV2 from "./RevealV2.jsx";
 import "./RSVPFormV2.css";
+
+// Flip to false to reopen registration — the form is untouched underneath,
+// this just swaps what renders in the card.
+const REGISTRATION_OPEN = false;
 
 const REGIONS = [
   "UI",
@@ -94,17 +98,44 @@ export default function RSVPFormV2() {
     <section id='rsvp' className='v2-section v2-rsvp'>
       <div className='v2-container v2-rsvp-inner'>
         <RevealV2 as='div' className='v2-section-head'>
-          <p className='v2-eyebrow v2-rsvp-eyebrow'>Turn The Page</p>
-          <h2>Write yourself into the story.</h2>
+          <p className='v2-eyebrow v2-rsvp-eyebrow'>
+            {REGISTRATION_OPEN ? "Turn The Page" : "Registration Closed"}
+          </p>
+          <h2>
+            {REGISTRATION_OPEN
+              ? "Write yourself into the story."
+              : "Registration is closed."}
+          </h2>
           <p>
-            Free to attend. Tell us who you are and where you&rsquo;re coming
-            from.
+            {REGISTRATION_OPEN ? (
+              <>
+                Free to attend. Tell us who you are and where you&rsquo;re
+                coming from.
+              </>
+            ) : (
+              <>
+                We&rsquo;ve closed registration for THE MOISTURE CONFERENCE.
+                Thank you to everyone who signed up &mdash; we&rsquo;ll see
+                you tomorrow, 28th August, 2026.
+              </>
+            )}
           </p>
         </RevealV2>
 
         <RevealV2 as='div' className='v2-bezel v2-bezel-butter v2-rsvp-card' delay={120}>
           <div className='v2-bezel-core v2-rsvp-card-core'>
-          {submitted ? (
+          {!REGISTRATION_OPEN ? (
+            <div className='v2-rsvp-success v2-rise-in'>
+              <div className='v2-rsvp-success-icon v2-rsvp-closed-icon'>
+                <IconClose />
+              </div>
+              <h3>Registration is closed.</h3>
+              <p>
+                Thank you to everyone who signed up. We can&rsquo;t wait to
+                see you tomorrow, 28th August, 2026.
+              </p>
+            </div>
+          ) : submitted ? (
             <div className='v2-rsvp-success v2-rise-in'>
               <Mascot
                 variant='drip'

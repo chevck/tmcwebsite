@@ -108,6 +108,10 @@
   margin-bottom: 16px;
 }
 
+.v4-form-closed svg {
+  color: var(--v4-ink-soft);
+}
+
 .v4-form-success h3 {
   font-size: 24px;
   margin-bottom: 12px;

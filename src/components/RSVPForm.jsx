@@ -1,9 +1,13 @@
 import { useState } from 'react'
-import { IconArrowRight, IconCheck } from './icons.jsx'
+import { IconArrowRight, IconCheck, IconClose } from './icons.jsx'
 import Reveal from './Reveal.jsx'
 import SectionDivider from './SectionDivider.jsx'
 import { submitRSVP } from '../lib/rsvp.js'
 import './RSVPForm.css'
+
+// Flip to false to reopen registration — the form and its Firestore wiring
+// are untouched underneath, this just swaps what renders in the card.
+const REGISTRATION_OPEN = false
 
 const REGIONS = [
   'UI',
@@ -100,16 +104,39 @@ export default function RSVPForm() {
 
       <div className="container rsvp-inner">
         <Reveal as="div" className="section-head rsvp-head">
-          <p className="eyebrow rsvp-eyebrow">Secure Your Seat</p>
-          <h2>You in?</h2>
+          <p className="eyebrow rsvp-eyebrow">
+            {REGISTRATION_OPEN ? 'Secure Your Seat' : 'Registration Closed'}
+          </p>
+          <h2>{REGISTRATION_OPEN ? 'You in?' : 'Registration is closed.'}</h2>
           <p>
-            Free to attend. Tell us who you are and where you&rsquo;re coming from
-            &mdash; we&rsquo;ll take it from there.
+            {REGISTRATION_OPEN ? (
+              <>
+                Free to attend. Tell us who you are and where you&rsquo;re coming from
+                &mdash; we&rsquo;ll take it from there.
+              </>
+            ) : (
+              <>
+                We&rsquo;ve closed registration for THE MOISTURE CONFERENCE.
+                Thank you to everyone who signed up &mdash; we&rsquo;ll see
+                you tomorrow, 28th August, 2026.
+              </>
+            )}
           </p>
         </Reveal>
 
         <Reveal as="div" className="rsvp-card" delay={120}>
-          {submitted ? (
+          {!REGISTRATION_OPEN ? (
+            <div className="rsvp-success rise-in">
+              <div className="rsvp-success-icon rsvp-closed-icon">
+                <IconClose />
+              </div>
+              <h3>Registration is closed.</h3>
+              <p>
+                Thank you to everyone who signed up. We can&rsquo;t wait to
+                see you tomorrow, 28th August, 2026.
+              </p>
+            </div>
+          ) : submitted ? (
             <div className="rsvp-success rise-in">
               <div className="rsvp-success-icon">
                 <IconCheck />
