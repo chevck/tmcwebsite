@@ -1,10 +1,21 @@
 import { useState } from "react";
 import { AnimatePresence, motion } from "framer-motion";
-import { IconArrowUpRight, IconCheck } from "../../components/icons.jsx";
+import {
+  IconArrowUpRight,
+  IconCheck,
+  IconClose,
+  IconInstagram,
+  IconMail,
+  IconPhone,
+} from "../../components/icons.jsx";
 import MagneticButton from "../../components/MagneticButton.jsx";
 import RevealV3 from "./RevealV3.jsx";
 import "./RSVPV3.css";
 import { submitRSVP } from "../../lib/rsvp.js";
+
+// Flip to false to reopen registration — the form and its Firestore wiring
+// are untouched underneath, this just swaps what renders in the card.
+const REGISTRATION_OPEN = false;
 
 const REGIONS = [
   "UI",
@@ -101,19 +112,37 @@ export default function RSVPV3() {
         <RevealV3 as='div' className='v3-section-head'>
           <p className='v3-eyebrow'>
             <span className='v3-eyebrow-dot' />
-            Secure Your Seat
+            {REGISTRATION_OPEN ? "Secure Your Seat" : "Registration Closed"}
           </p>
-          <h2>You in?</h2>
+          <h2>{REGISTRATION_OPEN ? "You in?" : "Registration is closed."}</h2>
           <p>
-            Free to attend. Tell us who you are and where you&rsquo;re coming
-            from. We&rsquo;ll take it from there.
+            {REGISTRATION_OPEN
+              ? "Free to attend. Tell us who you are and where you’re coming from. We’ll take it from there."
+              : "We’ve closed registration for THE MOISTURE CONFERENCE. Thank you to everyone who signed up — we’ll see you on the day."}
           </p>
         </RevealV3>
 
         <RevealV3 as='div' className='v3-bezel v3-rsvp-card' delay={120}>
           <div className='v3-bezel-core v3-rsvp-card-core'>
             <AnimatePresence mode='wait'>
-              {submitted ? (
+              {!REGISTRATION_OPEN ? (
+                <motion.div
+                  key='closed'
+                  className='v3-rsvp-closed'
+                  initial={{ opacity: 0, y: 12, filter: "blur(6px)" }}
+                  animate={{ opacity: 1, y: 0, filter: "blur(0px)" }}
+                  transition={{ duration: 0.7, ease: [0.16, 1, 0.3, 1] }}
+                >
+                  <div className='v3-rsvp-closed-icon'>
+                    <IconClose />
+                  </div>
+                  <h3>Registration is closed.</h3>
+                  <p>
+                    Thank you to everyone who signed up. We can&rsquo;t wait
+                    to see you on the day.
+                  </p>
+                </motion.div>
+              ) : submitted ? (
                 <motion.div
                   key='success'
                   className='v3-rsvp-success'
