@@ -135,6 +135,11 @@ export default function RSVPForm() {
                 Thank you to everyone who signed up. We can&rsquo;t wait to
                 see you tomorrow, 28th August, 2026.
               </p>
+              <p className="rsvp-closed-note">
+                We&rsquo;ve emailed everyone who registered with
+                tomorrow&rsquo;s venue details &mdash; please check your
+                inbox (and spam folder) if you haven&rsquo;t seen it.
+              </p>
             </div>
           ) : submitted ? (
             <div className="rsvp-success rise-in">

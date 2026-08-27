@@ -123,6 +123,16 @@
   max-width: 380px;
 }
 
+.v4-form-success .v4-form-closed-note {
+  padding: 14px 20px;
+  border-radius: 4px;
+  background: var(--v4-cobalt-soft);
+  border: 1px solid var(--v4-line);
+  color: var(--v4-ink);
+  font-size: 14.5px;
+  font-weight: 500;
+}
+
 @media (max-width: 860px) {
   .v4-form-inner {
     grid-template-columns: 1fr;

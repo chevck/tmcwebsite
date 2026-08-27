@@ -135,6 +135,16 @@
   max-width: 380px;
 }
 
+.v2-rsvp-success .v2-rsvp-closed-note {
+  padding: 14px 20px;
+  border-radius: 14px;
+  background: var(--v2-butter);
+  border: 2px solid var(--v2-ink);
+  color: var(--v2-ink);
+  font-size: 14.5px;
+  font-weight: 600;
+}
+
 @media (max-width: 560px) {
   .v2-rsvp-card-core {
     padding: 24px 18px;

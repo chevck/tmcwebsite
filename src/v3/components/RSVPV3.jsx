@@ -143,6 +143,11 @@ export default function RSVPV3() {
                     Thank you to everyone who signed up. We can&rsquo;t wait to
                     see you tomorrow, 28th August, 2026.
                   </p>
+                  <p className='v3-rsvp-closed-note'>
+                    We&rsquo;ve emailed everyone who registered with
+                    tomorrow&rsquo;s venue details — please check your inbox
+                    (and spam folder) if you haven&rsquo;t seen it.
+                  </p>
                 </motion.div>
               ) : submitted ? (
                 <motion.div
