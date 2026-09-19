@@ -1,7 +1,20 @@
 /* THE MOISTURE CONFERENCE — August 28th, 2026
    Cinematic illustrated skin: deep off-black, glowing amber/emerald mesh,
-   glass double-bezel surfaces, hand-drawn constellation-style illustration.
-   Scoped under .v3-page so it never leaks into the classic or storybook skins. */
+   glass double-bezel surfaces, hand-drawn constellation-style illustration. */
+
+/* Now the only edition, so this is effectively the app's global reset —
+   kept unscoped (not under .v3-page) since it targets html/body directly. */
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+}
+
+button {
+  font-family: inherit;
+}
 
 .v3-page {
   --v3-bg: #070c0b;

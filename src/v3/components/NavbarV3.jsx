@@ -1,5 +1,6 @@
 import { useEffect, useState } from "react";
 import { AnimatePresence, motion } from "framer-motion";
+import { Link } from "react-router-dom";
 import MagneticButton from "../../components/MagneticButton.jsx";
 import {
   IconArrowUpRight,
@@ -12,12 +13,17 @@ import {
 } from "../../components/icons.jsx";
 import "./NavbarV3.css";
 
+// Absolute path + hash (not a bare "#legend") so these still work when
+// clicked from /media or any other route — same-path navigation still
+// scrolls smoothly, it's only cross-route clicks that need the leading "/".
 const LINKS = [
-  { href: "#legend", label: "The Legend" },
-  { href: "#trail", label: "The Streams" },
-  { href: "#mentors", label: "The Voices" },
-  { href: "#event", label: "The Gathering" },
+  { href: "/#legend", label: "The Legend" },
+  { href: "/#trail", label: "The Streams" },
+  { href: "/#mentors", label: "The Voices" },
+  { href: "/#event", label: "The Gathering" },
 ];
+
+const MotionLink = motion.create(Link);
 
 const menuVariants = {
   hidden: { opacity: 0 },
@@ -57,7 +63,7 @@ export default function NavbarV3({
         <div className='v3-navbar-pill'>
           <a
             className='v3-navbar-brand'
-            href='#top'
+            href='/#top'
             onClick={() => setOpen(false)}
           >
             <LogoMark className='v3-navbar-mark' />
@@ -73,11 +79,11 @@ export default function NavbarV3({
           </nav>
 
           <MagneticButton
-            as='a'
-            href='#rsvp'
+            as='link'
+            to='/media'
             className='v3-btn v3-btn-primary v3-navbar-cta'
           >
-            Register
+            Media
             <span className='v3-btn-icon'>
               <IconArrowUpRight />
             </span>
@@ -162,17 +168,17 @@ export default function NavbarV3({
                   {link.label}
                 </motion.a>
               ))}
-              <motion.a
-                href='#rsvp'
+              <MotionLink
+                to='/media'
                 className='v3-btn v3-btn-primary v3-navbar-overlay-cta'
                 variants={linkVariants}
                 onClick={() => setOpen(false)}
               >
-                Register &middot; It&rsquo;s Free
+                View Event Photos
                 <span className='v3-btn-icon'>
                   <IconArrowUpRight />
                 </span>
-              </motion.a>
+              </MotionLink>
               <motion.button
                 type='button'
                 className='v3-navbar-theme v3-navbar-theme-mobile'

@@ -23,7 +23,6 @@ const MENTORS = [
     tilt: -2.5,
     photo: faithAvatar,
     revealed: true,
-    justRevealed: true,
   },
   {
     name: "Ifeoluwa Ogunsanya",

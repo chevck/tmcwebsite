@@ -7,11 +7,11 @@ import RevealV3 from "./RevealV3.jsx";
 import "./FooterV3.css";
 
 const LINKS = [
-  { href: "#legend", label: "The Legend" },
-  { href: "#trail", label: "The Streams" },
-  { href: "#mentors", label: "The Voices" },
-  { href: "#event", label: "The Gathering" },
-  { href: "#rsvp", label: "Register" },
+  { href: "/#legend", label: "The Legend" },
+  { href: "/#trail", label: "The Streams" },
+  { href: "/#mentors", label: "The Voices" },
+  { href: "/#event", label: "The Gathering" },
+  { href: "/media", label: "Media" },
 ];
 
 export default function FooterV3() {

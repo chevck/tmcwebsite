@@ -42,17 +42,16 @@ export default function EventV3() {
               </ul>
 
               <p className='v3-event-note'>
-                Free to attend. Open to all young men ages 16-24. Seats are
-                limited, so registering secures your spot.
+                Free to attend. Open to all young men ages 16-24.
               </p>
 
               <div className='v3-event-actions'>
                 <MagneticButton
-                  as='a'
-                  href='#rsvp'
+                  as='link'
+                  to='/media'
                   className='v3-btn v3-btn-primary'
                 >
-                  Register Now
+                  View Event Photos
                   <span className='v3-btn-icon'>
                     <IconArrowUpRight />
                   </span>

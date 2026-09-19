@@ -50,11 +50,11 @@ export default function HeroV3() {
             variants={fadeUp}
           >
             <MagneticButton
-              as='a'
-              href='#rsvp'
+              as='link'
+              to='/media'
               className='v3-btn v3-btn-primary'
             >
-              Register &middot; It&rsquo;s Free
+              View Event Photos
               <span className='v3-btn-icon'>
                 <IconArrowUpRight />
               </span>

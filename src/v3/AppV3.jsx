@@ -7,12 +7,10 @@ import EventNoticeV3 from "./components/EventNoticeV3.jsx";
 import NavbarV3 from "./components/NavbarV3.jsx";
 import HeroV3 from "./components/HeroV3.jsx";
 import LegendV3 from "./components/LegendV3.jsx";
-import StepsV3 from "./components/StepsV3.jsx";
 import TrailV3 from "./components/TrailV3.jsx";
 import EventV3 from "./components/EventV3.jsx";
 import HostV3 from "./components/HostV3.jsx";
 import MentorsV3 from "./components/MentorsV3.jsx";
-import RSVPV3 from "./components/RSVPV3.jsx";
 import FooterV3 from "./components/FooterV3.jsx";
 
 const THEME_STORAGE_KEY = "v3-theme";
@@ -77,12 +75,10 @@ export default function AppV3() {
       <main>
         <HeroV3 />
         <LegendV3 />
-        <StepsV3 />
         <TrailV3 />
         <EventV3 />
         <HostV3 />
         <MentorsV3 />
-        <RSVPV3 />
       </main>
       <FooterV3 />
     </div>
